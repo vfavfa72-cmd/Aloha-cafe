@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты — Aloha Coffee</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">☕ Aloha</div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="menu.html">Меню</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+    <a href="menu.html" class="btn-nav">Меню</a>
+  </header>
+
+  <section class="page-hero">
+    <h1>Контакты</h1>
+    <p>Мы всегда рады вас видеть</p>
+  </section>
+
+  <section class="contacts-section">
+
+    <!-- ИНФОРМАЦИЯ -->
+    <div class="contacts-info">
+      <h2>Как нас найти</h2>
+
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Адрес</h4>
+          <p>ул. Кофейная, 12, Москва</p>
+          <p>Рядом с метро Арбатская</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Пн–Пт: 8:00 — 22:00</p>
+          <p>Сб–Вс: 9:00 — 23:00</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Телефон</h4>
+          <p>+7 (495) 123-45-67</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <h4>Email</h4>
+          <p>hello@aloha-coffee.ru</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div>
+          <h4>Социальные сети</h4>
+          <p>Instagram: @aloha_coffee</p>
+          <p>ВКонтакте: vk.com/aloha_coffee</p>
+          <p>Telegram: @aloha_coffee_bot</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ФОРМА -->
+    <div class="contacts-form">
+      <h2>Напишите нам</h2>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Ваше имя</label>
+          <input type="text" id="name" placeholder="Иван Иванов" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="ivan@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Тема</label>
+          <select id="subject">
+            <option>Бронирование столика</option>
+            <option>Вопрос о меню</option>
+            <option>Корпоративный заказ</option>
+            <option>Отзыв</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Сообщение</label>
+          <textarea id="message" rows="5" placeholder="Ваше сообщение..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Отправить</button>
+      </form>
+      <div id="success-msg" class="success-msg" style="display:none;">
+        ✅ Спасибо! Мы свяжемся с вами в ближайшее время.
+      </div>
+    </div>
+
+  </section>
+
+  <!-- КАРТА (заглушка) -->
+  <section class="map-section">
+    <div class="map-placeholder">
+      <div class="map-inner">
+        <span>🗺️</span>
+        <p>ул. Кофейная, 12, Москва</p>
+        <p style="font-size:0.9rem;opacity:0.7;">Здесь будет карта</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">☕ Aloha Coffee</div>
+    <div class="footer-links">
+      <a href="index.html">Главная</a>
+      <a href="menu.html">Меню</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </div>
+    <p class="footer-copy">© 2026 Aloha Coffee. Все права защищены.</p>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.querySelector('form').style.display = 'none';
+      document.getElementById('success-msg').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
